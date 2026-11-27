@@ -93,9 +93,11 @@ I'm always interested in collaborating, exchanging ideas, and learning from peop
 </p>
 ## 🗂️ Previous GitHub Profiles
 
-Some of my previous work and activities can be found on these GitHub profiles:
-
-- [Kisaca-Enes](https://github.com/Kisaca-Enes)
-- [BoxStrikesTeam](https://github.com/BoxStrikesTeam)
-
-
+<p align="center">
+  <a href="https://github.com/Kisaca-Enes">
+    <img src="https://img.shields.io/badge/Kisaca--Enes-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/BoxStrikesTeam">
+    <img src="https://img.shields.io/badge/BoxStrikesTeam-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
