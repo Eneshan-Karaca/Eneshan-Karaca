@@ -91,7 +91,7 @@ I'm always interested in collaborating, exchanging ideas, and learning from peop
 <p align="center">
   <i>Learning never stops.</i>
 </p>
-## 🗂️ Previous GitHub Profiles
+# 🗂️ Previous GitHub Profiles
 
 <p align="center">
   <a href="https://github.com/Kisaca-Enes">
