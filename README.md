@@ -91,3 +91,11 @@ I'm always interested in collaborating, exchanging ideas, and learning from peop
 <p align="center">
   <i>Learning never stops.</i>
 </p>
+## 🗂️ Previous GitHub Profiles
+
+Some of my previous work and activities can be found on these GitHub profiles:
+
+- [Kisaca-Enes](https://github.com/Kisaca-Enes)
+- [BoxStrikesTeam](https://github.com/BoxStrikesTeam)
+
+
